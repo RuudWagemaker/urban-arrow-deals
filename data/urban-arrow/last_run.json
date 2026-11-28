@@ -1,5 +1,5 @@
 {
- "started_at": "2026-11-28T15:33:05+00:00",
+ "started_at": "2026-11-28T22:29:49+00:00",
  "sources": {
   "marktplaats": {
    "searches": [
@@ -25,14 +25,14 @@
   }
  },
  "merge": {
-  "new": 28,
-  "updated": 999,
-  "price_changes": 4,
-  "removed": 17,
+  "new": 8,
+  "updated": 1019,
+  "price_changes": 2,
+  "removed": 8,
   "relists": 0
  },
- "finished_at": "2026-11-28T15:35:25+00:00",
+ "finished_at": "2026-11-28T22:31:25+00:00",
  "active_listings": 1027,
- "active_items": 332,
+ "active_items": 334,
  "llm_backend": "cli"
 }
