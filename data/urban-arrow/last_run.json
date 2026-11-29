@@ -1,5 +1,5 @@
 {
- "started_at": "2026-11-29T15:35:23+00:00",
+ "started_at": "2026-11-29T22:41:14+00:00",
  "sources": {
   "marktplaats": {
    "searches": [
@@ -7,8 +7,8 @@
      "query": "urban arrow",
      "category": null,
      "pages": 11,
-     "listings": 1038,
-     "total": 1038,
+     "listings": 1029,
+     "total": 1029,
      "error": null
     },
     {
@@ -20,19 +20,19 @@
      "error": null
     }
    ],
-   "unique_listings": 1040,
+   "unique_listings": 1031,
    "complete": true
   }
  },
  "merge": {
-  "new": 35,
-  "updated": 1005,
-  "price_changes": 13,
-  "removed": 22,
-  "relists": 2
+  "new": 3,
+  "updated": 1028,
+  "price_changes": 9,
+  "removed": 12,
+  "relists": 0
  },
- "finished_at": "2026-11-29T15:37:29+00:00",
- "active_listings": 1040,
- "active_items": 328,
+ "finished_at": "2026-11-29T22:42:30+00:00",
+ "active_listings": 1031,
+ "active_items": 326,
  "llm_backend": "cli"
 }
