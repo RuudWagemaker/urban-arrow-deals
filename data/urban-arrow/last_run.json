@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-02T07:59:47+00:00",
+ "started_at": "2026-12-03T10:16:30+00:00",
  "sources": {
   "marktplaats": {
    "searches": [
@@ -8,7 +8,7 @@
      "category": null,
      "pages": 12,
      "listings": 364,
-     "total": 1010,
+     "total": 1005,
      "error": null
     },
     {
@@ -20,19 +20,19 @@
      "error": null
     }
    ],
-   "unique_listings": 135,
+   "unique_listings": 137,
    "complete": false
   }
  },
  "merge": {
-  "new": 8,
-  "updated": 127,
-  "price_changes": 3,
+  "new": 15,
+  "updated": 122,
+  "price_changes": 9,
   "removed": 0,
-  "relists": 1
+  "relists": 2
  },
- "finished_at": "2026-12-02T08:01:23+00:00",
- "active_listings": 1027,
- "active_items": 331,
+ "finished_at": "2026-12-03T10:18:22+00:00",
+ "active_listings": 1042,
+ "active_items": 336,
  "llm_backend": "cli"
 }
