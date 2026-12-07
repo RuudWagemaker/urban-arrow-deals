@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-06T22:47:31+00:00",
+ "started_at": "2026-12-07T19:34:34+00:00",
  "sources": {
   "marktplaats": {
    "searches": [
@@ -8,31 +8,57 @@
      "category": null,
      "pages": 12,
      "listings": 360,
-     "total": 987,
+     "total": 982,
      "error": null
     },
     {
      "query": "urbanarrow",
      "category": null,
      "pages": 1,
-     "listings": 3,
-     "total": 3,
+     "listings": 5,
+     "total": 5,
      "error": null
     }
    ],
-   "unique_listings": 123,
+   "unique_listings": 124,
+   "description_debug": [
+    {
+     "url": "https://www.marktplaats.nl/v/fietsen-en-brommers/fietsonderdelen/m2474601442-urban-arrow-adaptors",
+     "page_length": 107066,
+     "snippet_found_at": [],
+     "context": [],
+     "script_tags": [
+      "<script crossorigin=\"anonymous\" async=\"\" src=\"//www.hzcdn.io/bff/static/vendor/ecg-js-ga-tracking/index.0eda3f48.js\">",
+      "<script async=\"\" src=\"https://securepubads.g.doubleclick.net/tag/js/gpt.js\">",
+      "<script async=\"\" src=\"https://marktplaats-cdn.relevant-digital.com/static/tags/6ae331ec9a43f76f900b23ca.js\">",
+      "<script type=\"application/ld+json\">",
+      "<script type=\"application/ld+json\">",
+      "<script type=\"application/ld+json\">",
+      "<script>",
+      "<script>",
+      "<script crossorigin=\"anonymous\" src=\"//www.hzcdn.io/bff/static/vendor/sourcepoint-lib/index.86f3f5f6.js\">",
+      "<script defer=\"\" src=\"https://consent.marktplaats.nl/unified/wrapperMessagingWithoutDetection.js\">",
+      "<script>",
+      "<script>",
+      "<script>",
+      "<script>",
+      "<script>"
+     ],
+     "has_json_ld": true
+    }
+   ],
    "complete": false
   }
  },
  "merge": {
-  "new": 14,
-  "updated": 109,
+  "new": 22,
+  "updated": 102,
   "price_changes": 6,
   "removed": 0,
-  "relists": 0
+  "relists": 1
  },
- "finished_at": "2026-12-06T22:49:19+00:00",
- "active_listings": 1166,
- "active_items": 389,
+ "finished_at": "2026-12-07T19:37:10+00:00",
+ "active_listings": 1188,
+ "active_items": 403,
  "llm_backend": "cli"
 }
