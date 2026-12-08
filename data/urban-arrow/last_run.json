@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-07T19:34:34+00:00",
+ "started_at": "2026-12-08T06:45:47+00:00",
  "sources": {
   "marktplaats": {
    "searches": [
@@ -8,7 +8,7 @@
      "category": null,
      "pages": 12,
      "listings": 360,
-     "total": 982,
+     "total": 979,
      "error": null
     },
     {
@@ -20,11 +20,11 @@
      "error": null
     }
    ],
-   "unique_listings": 124,
+   "unique_listings": 125,
    "description_debug": [
     {
-     "url": "https://www.marktplaats.nl/v/fietsen-en-brommers/fietsonderdelen/m2474601442-urban-arrow-adaptors",
-     "page_length": 107066,
+     "url": "https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-bakfietsen/m2474748012-urban-arrow",
+     "page_length": 107425,
      "snippet_found_at": [],
      "context": [],
      "script_tags": [
@@ -51,14 +51,14 @@
   }
  },
  "merge": {
-  "new": 22,
-  "updated": 102,
-  "price_changes": 6,
+  "new": 4,
+  "updated": 121,
+  "price_changes": 2,
   "removed": 0,
-  "relists": 1
+  "relists": 0
  },
- "finished_at": "2026-12-07T19:37:10+00:00",
- "active_listings": 1188,
- "active_items": 403,
+ "finished_at": "2026-12-08T06:47:15+00:00",
+ "active_listings": 1192,
+ "active_items": 405,
  "llm_backend": "cli"
 }
