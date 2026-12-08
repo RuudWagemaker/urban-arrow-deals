@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-08T06:45:47+00:00",
+ "started_at": "2026-12-08T20:28:41+00:00",
  "sources": {
   "marktplaats": {
    "searches": [
@@ -8,7 +8,7 @@
      "category": null,
      "pages": 12,
      "listings": 360,
-     "total": 979,
+     "total": 973,
      "error": null
     },
     {
@@ -21,44 +21,18 @@
     }
    ],
    "unique_listings": 125,
-   "description_debug": [
-    {
-     "url": "https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-bakfietsen/m2474748012-urban-arrow",
-     "page_length": 107425,
-     "snippet_found_at": [],
-     "context": [],
-     "script_tags": [
-      "<script crossorigin=\"anonymous\" async=\"\" src=\"//www.hzcdn.io/bff/static/vendor/ecg-js-ga-tracking/index.0eda3f48.js\">",
-      "<script async=\"\" src=\"https://securepubads.g.doubleclick.net/tag/js/gpt.js\">",
-      "<script async=\"\" src=\"https://marktplaats-cdn.relevant-digital.com/static/tags/6ae331ec9a43f76f900b23ca.js\">",
-      "<script type=\"application/ld+json\">",
-      "<script type=\"application/ld+json\">",
-      "<script type=\"application/ld+json\">",
-      "<script>",
-      "<script>",
-      "<script crossorigin=\"anonymous\" src=\"//www.hzcdn.io/bff/static/vendor/sourcepoint-lib/index.86f3f5f6.js\">",
-      "<script defer=\"\" src=\"https://consent.marktplaats.nl/unified/wrapperMessagingWithoutDetection.js\">",
-      "<script>",
-      "<script>",
-      "<script>",
-      "<script>",
-      "<script>"
-     ],
-     "has_json_ld": true
-    }
-   ],
    "complete": false
   }
  },
  "merge": {
-  "new": 4,
-  "updated": 121,
+  "new": 16,
+  "updated": 109,
   "price_changes": 2,
   "removed": 0,
-  "relists": 0
+  "relists": 1
  },
- "finished_at": "2026-12-08T06:47:15+00:00",
- "active_listings": 1192,
- "active_items": 405,
+ "finished_at": "2026-12-08T20:30:46+00:00",
+ "active_listings": 1208,
+ "active_items": 411,
  "llm_backend": "cli"
 }
