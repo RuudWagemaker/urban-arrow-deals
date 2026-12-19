@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-18T23:43:09+00:00",
+ "started_at": "2026-12-19T12:09:59+00:00",
  "sources": {
   "marktplaats": {
    "searches": [
@@ -8,7 +8,7 @@
      "category": null,
      "pages": 12,
      "listings": 360,
-     "total": 946,
+     "total": 938,
      "error": null
     },
     {
@@ -21,44 +21,18 @@
     }
    ],
    "unique_listings": 136,
-   "description_debug": [
-    {
-     "url": "https://www.marktplaats.nl/v/fietsen-en-brommers/fietsonderdelen/m2478415248-gezocht-kapot-urban-arrow-bakfiets-voorwiel",
-     "page_length": 109114,
-     "snippet_found_at": [],
-     "context": [],
-     "script_tags": [
-      "<script crossorigin=\"anonymous\" async=\"\" src=\"//www.hzcdn.io/bff/static/vendor/ecg-js-ga-tracking/index.a8f42fae.js\">",
-      "<script async=\"\" src=\"https://securepubads.g.doubleclick.net/tag/js/gpt.js\">",
-      "<script async=\"\" src=\"https://marktplaats-cdn.relevant-digital.com/static/tags/6ae331ec9a43f76f900b23ca.js\">",
-      "<script type=\"application/ld+json\">",
-      "<script type=\"application/ld+json\">",
-      "<script type=\"application/ld+json\">",
-      "<script>",
-      "<script>",
-      "<script crossorigin=\"anonymous\" src=\"//www.hzcdn.io/bff/static/vendor/sourcepoint-lib/index.86f3f5f6.js\">",
-      "<script defer=\"\" src=\"https://consent.marktplaats.nl/unified/wrapperMessagingWithoutDetection.js\">",
-      "<script>",
-      "<script>",
-      "<script>",
-      "<script>",
-      "<script>"
-     ],
-     "has_json_ld": true
-    }
-   ],
    "complete": false
   }
  },
  "merge": {
-  "new": 7,
-  "updated": 129,
-  "price_changes": 2,
+  "new": 14,
+  "updated": 122,
+  "price_changes": 8,
   "removed": 0,
   "relists": 0
  },
- "finished_at": "2026-12-18T23:44:48+00:00",
- "active_listings": 1492,
- "active_items": 531,
+ "finished_at": "2026-12-19T12:11:48+00:00",
+ "active_listings": 1506,
+ "active_items": 534,
  "llm_backend": "cli"
 }
