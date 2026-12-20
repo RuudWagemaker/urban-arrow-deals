@@ -36,7 +36,7 @@
   "id": "marktplaats:m1276819345",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9c/9ce1054f-a53d-4da1-b3db-54ce7f99bcfc?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.5585167416996,
   "llm_attrs": {
    "accessories": [],
@@ -223,7 +223,7 @@
   "id": "marktplaats:m1851078165",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/eb/eb95ad7d-f2be-46d1-8176-8da7219aba7d?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3505639955071,
   "llm_attrs": {
    "accessories": [],
@@ -867,7 +867,7 @@
   "id": "marktplaats:m2221563637",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1d/1d234253-9435-4bbe-b6cc-e045262cbdd2?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.1550347749653,
   "llm_attrs": {
    "accessories": [
@@ -1336,7 +1336,7 @@
   "id": "marktplaats:m2284885414",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a9/a93bb1b4-136f-4b84-8214-9ce27abfa13f?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.2545463621941,
   "llm_attrs": {
    "accessories": [
@@ -1514,7 +1514,7 @@
   "id": "marktplaats:m2326298204",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2c/2cb085a8-51a0-4016-9161-71d584758cd9?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.331219976616,
   "llm_attrs": {
    "accessories": [
@@ -1545,7 +1545,7 @@
    "is_cheapest": false,
    "vs_msrp_pct": 26.3
   },
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 5524,
   "price_history": [
    [
@@ -2362,10 +2362,10 @@
   "id": "marktplaats:m2346987452",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a3/a39299be-8c10-48f7-bbf1-46f4f6118531?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.331219976616,
   "lon": 4.86827661735352,
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 37,
   "price_history": [
    [
@@ -2575,7 +2575,7 @@
   "id": "marktplaats:m2378214129",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5dbe132e-46fe-4ee1-8d20-9ec8d5845c01?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 53.2017389595277,
   "lon": 6.11369356455303,
   "posted_at": "Vandaag",
@@ -2646,10 +2646,10 @@
   "id": "marktplaats:m2387363106",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e6e42493-070e-4233-9781-2f191de1bbd0?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.331219976616,
   "lon": 4.86827661735352,
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 99,
   "price_history": [
    [
@@ -2717,7 +2717,7 @@
   "id": "marktplaats:m2392539608",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/befd6407-d5d9-4245-b9b6-92087cb9235e?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.331219976616,
   "lon": 4.8682766173535,
   "posted_at": "5 dec 26",
@@ -3209,7 +3209,7 @@
   "id": "marktplaats:m2401849733",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/42267295-4aa6-4859-af80-2afdf231c81b?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 53.2017389595277,
   "lon": 6.11369356455303,
   "posted_at": "Vandaag",
@@ -3394,7 +3394,7 @@
   "id": "marktplaats:m2405096250",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c7b6c46d-b7ce-4799-8377-5172d1e05a84?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.5044311593337,
   "llm_attrs": {
    "accessories": [
@@ -3546,7 +3546,7 @@
   "id": "marktplaats:m2406094414",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8ef67662-27bf-4487-b685-4973531cb501?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.1234867656969,
   "llm_attrs": {
    "accessories": [
@@ -15592,7 +15592,7 @@
   "id": "marktplaats:m2435264871",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b2caf84f-233a-46f1-aaf2-c9730d656104?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3104904268384,
   "llm_attrs": {
    "accessories": [],
@@ -46688,7 +46688,7 @@
   "id": "marktplaats:m2452472083",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/46d0ec66-a671-45d0-a111-3b7552344236?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.932795613786,
   "llm_attrs": {
    "accessories": [
@@ -101095,7 +101095,7 @@
   "id": "marktplaats:m2460749764",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/54c6bbb2-24e5-4be7-a893-be6a914c7c71?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.310490426838,
   "llm_attrs": {
    "accessories": [],
@@ -134502,7 +134502,7 @@
   "id": "marktplaats:m2463706524",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/df654d9f-e51b-4187-878f-d3d86647c211?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 53.1554356850663,
   "llm_attrs": {
    "accessories": [
@@ -155929,7 +155929,7 @@
   "id": "marktplaats:m2465679051",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e5ab3131-6db7-4cce-b3dc-f8c0e20fd638?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 53.0854356468131,
   "llm_attrs": {
    "accessories": [
@@ -181916,7 +181916,7 @@
   "id": "marktplaats:m2468277095",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d6ea4c1a-47e4-4b03-8084-a94de063c575?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3455818470882,
   "lon": 4.87640039207435,
   "new_ad_at": "2026-11-21T14:43:31+00:00",
@@ -184678,12 +184678,12 @@
   "id": "marktplaats:m2468378437",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a30cc685-fea6-4520-b0e6-fb0e75683ed9?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.2701004560887,
   "lon": 4.63034632749767,
   "new_ad_at": "2026-11-21T14:43:31+00:00",
   "new_ad_on": "2026-11-21",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 70,
   "price_history": [
    [
@@ -184753,7 +184753,7 @@
   "id": "marktplaats:m2468378454",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6bf1753b-56f2-475e-90b6-d700e4852154?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.2701004560887,
   "llm_attrs": {
    "accessories": [],
@@ -184777,7 +184777,7 @@
   "lon": 4.63034632749767,
   "new_ad_at": "2026-11-21T14:43:31+00:00",
   "new_ad_on": "2026-11-21",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": null,
   "price_history": [
    [
@@ -184852,7 +184852,7 @@
   "id": "marktplaats:m2468378461",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e13ca311-8794-45e7-8ea7-99bf847e3b90?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.2701004560887,
   "llm_attrs": {
    "accessories": [],
@@ -184876,7 +184876,7 @@
   "lon": 4.63034632749767,
   "new_ad_at": "2026-11-21T14:43:31+00:00",
   "new_ad_on": "2026-11-21",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": null,
   "price_history": [
    [
@@ -191374,7 +191374,7 @@
   "id": "marktplaats:m2468911083",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e71fc57a-6908-4b21-9281-5f3a2f2366c1?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.9276268641584,
   "llm_attrs": {
    "accessories": [],
@@ -201212,7 +201212,7 @@
   "id": "marktplaats:m2469909645",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a9f8215f-a53f-4af6-9875-326c62f5545b?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3845326618753,
   "lon": 4.63276194465001,
   "new_ad_at": "2026-11-25T17:18:06+00:00",
@@ -226369,7 +226369,7 @@
   "id": "marktplaats:m2472587267",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8ff6aa15-5dc9-4e57-8bd4-a3774186fb5d?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.040118937176,
   "lon": 4.3217210173221,
   "new_ad_at": "2026-12-03T10:17:49+00:00",
@@ -228024,7 +228024,7 @@
   "id": "marktplaats:m2472812490",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/92c007fc-14f3-49be-b3d8-fdaf02566934?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.348471858369,
   "llm_attrs": {
    "accessories": [
@@ -228417,7 +228417,7 @@
   "id": "marktplaats:m2472837212",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6b255217-0aa8-4805-958c-e619d3cf607b?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.352955054406,
   "lon": 4.6095028772193,
   "new_ad_at": "2026-12-03T10:17:49+00:00",
@@ -228965,7 +228965,7 @@
   "id": "marktplaats:m2472958987",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6c64e00a-266a-457c-b902-b2df25aa1cd9?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.414515403661,
   "lon": 4.8821906122052,
   "new_ad_at": "2026-12-03T10:17:49+00:00",
@@ -230598,7 +230598,7 @@
   "id": "marktplaats:m2473152333",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/727b4f7c-9493-4a4d-9f2d-f50a604b4329?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.5919675900958,
   "llm_attrs": {
    "accessories": [
@@ -232771,7 +232771,7 @@
   "id": "marktplaats:m2473330550",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3463da44-4987-40f6-b6a1-468ce620ee64?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.0942046395291,
   "llm_attrs": {
    "accessories": [
@@ -233012,7 +233012,7 @@
   "id": "marktplaats:m2473356105",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/74f8ba50-3bb7-4e34-a092-353a3a57ac58?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.0772909795587,
   "llm_attrs": {
    "accessories": [
@@ -233988,7 +233988,7 @@
   "id": "marktplaats:m2473479054",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e8d9124d-9df9-4830-a99b-cf9b841934f2?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.2372833402097,
   "llm_attrs": {
    "accessories": [
@@ -234335,7 +234335,7 @@
   "id": "marktplaats:m2473507996",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a174dd39-b3ae-4855-aa12-22b20d43cd95?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.924874434313,
   "lon": 4.49129018310225,
   "new_ad_at": "2026-12-05T01:00:31+00:00",
@@ -234613,7 +234613,7 @@
   "id": "marktplaats:m2473514826",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ee3e0afd-41a9-4928-bb17-c5383a9d2fdb?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.367795953578,
   "llm_attrs": {
    "accessories": [
@@ -234913,7 +234913,7 @@
   "id": "marktplaats:m2473567275",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d63c730c-f43c-44a5-a930-aae2b2e6bb68?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.435536507203,
   "llm_attrs": {
    "accessories": [],
@@ -235065,7 +235065,7 @@
   "id": "marktplaats:m2473575840",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ddcdff5e-61b9-4aca-9ecd-9abd6fdf0dbb?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.0545189142741,
   "llm_attrs": {
    "accessories": [
@@ -235214,7 +235214,7 @@
   "id": "marktplaats:m2473631612",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/60ee63be-5f82-4e9f-9bad-dc00e9f8aea9?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.353178903282,
   "llm_attrs": {
    "accessories": [
@@ -235363,7 +235363,7 @@
   "id": "marktplaats:m2473657456",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3f9b4d6a-ef4b-493a-939b-a6fb1517f850?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 53.201145723495,
   "llm_attrs": {
    "accessories": [
@@ -235506,7 +235506,7 @@
   "id": "marktplaats:m2473658933",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5d4db1fb-3eb6-4b59-9398-5feecf2694b8?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 53.201145723495,
   "llm_attrs": {
    "accessories": [
@@ -235792,7 +235792,7 @@
   "id": "marktplaats:m2473700926",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/14e86aa2-bbab-4ad1-8f69-cfd08a7544a0?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.163294353415,
   "llm_attrs": {
    "accessories": [],
@@ -236035,7 +236035,7 @@
   "id": "marktplaats:m2473703341",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9fec8ef2-3a72-4b88-820b-18ec612b5473?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.094855974836,
   "lon": 5.2430841929134,
   "new_ad_at": "2026-12-07T19:36:30+00:00",
@@ -236181,7 +236181,7 @@
   "id": "marktplaats:m2473761198",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b9b66b44-5305-4c1b-a576-3d5b10d07398?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 53.1443247813674,
   "lon": 7.04340844281739,
   "new_ad_at": "2026-12-05T15:40:24+00:00",
@@ -236806,7 +236806,7 @@
   "id": "marktplaats:m2473852270",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/702170e2-8062-4130-be43-c903da2744a6?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.289909511303,
   "lon": 5.7878638785841,
   "new_ad_at": "2026-12-05T15:40:24+00:00",
@@ -236935,7 +236935,7 @@
   "id": "marktplaats:m2473880864",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/70bdccf5-366a-4022-bd7d-04d02584fb31?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.9327956137855,
   "llm_attrs": {
    "accessories": [
@@ -237032,7 +237032,7 @@
   "id": "marktplaats:m2473910356",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6e67bedb-31e6-49c9-ad17-806cef04f4f2?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.36216776933,
   "lon": 4.88989212431498,
   "new_ad_at": "2026-12-07T19:36:30+00:00",
@@ -237538,7 +237538,7 @@
   "id": "marktplaats:m2473930497",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e0c46fce-5a3c-47e6-8518-324e4f1dbd3d?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.310490426838,
   "llm_attrs": {
    "accessories": [],
@@ -237630,7 +237630,7 @@
   "id": "marktplaats:m2473930591",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ff1a062a-3662-44c1-8545-bfefd57f7ad6?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.4692386528059,
   "lon": 5.697335984367,
   "new_ad_at": "2026-12-05T22:44:03+00:00",
@@ -238336,7 +238336,7 @@
   "id": "marktplaats:m2474048423",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9044e2ba-8f31-4034-bb29-689853f71a3a?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.648204174399,
   "lon": 4.8263574163762,
   "new_ad_at": "2026-12-08T20:30:15+00:00",
@@ -238409,7 +238409,7 @@
   "id": "marktplaats:m2474082603",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bfd490a9-04f9-4d98-a0bf-1ab9a57e555b?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.880837558827,
   "lon": 4.8249853288379,
   "new_ad_at": "2026-12-08T20:30:15+00:00",
@@ -238908,7 +238908,7 @@
   "id": "marktplaats:m2474121463",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5d075ec0-f622-4da9-a0af-896141405623?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.885279782566,
   "lon": 5.4255481197137,
   "new_ad_at": "2026-12-06T15:42:53+00:00",
@@ -238981,7 +238981,7 @@
   "id": "marktplaats:m2474122124",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5d075ec0-f622-4da9-a0af-896141405623?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.8852797825664,
   "lon": 5.42554811971369,
   "new_ad_at": "2026-12-06T15:42:53+00:00",
@@ -239056,7 +239056,7 @@
   "id": "marktplaats:m2474162604",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7563661c-d797-414c-8e8c-cd70f3db39fa?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.936055354985,
   "llm_attrs": {
    "accessories": [],
@@ -239148,7 +239148,7 @@
   "id": "marktplaats:m2474163000",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8363ee2d-5cc2-4613-a501-5b90b7454857?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.0157319570142,
   "lon": 4.36301855223379,
   "new_ad_at": "2026-12-09T06:47:44+00:00",
@@ -242717,7 +242717,7 @@
   "id": "marktplaats:m2474540845",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1665cd40-3277-41fd-b38b-49df3da6d293?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.0445000994899,
   "llm_attrs": {
    "accessories": [
@@ -243317,7 +243317,7 @@
   "id": "marktplaats:m2474564926",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/35307ac9-36d7-4c47-bd14-5f91128ee7bd?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.0445000994899,
   "llm_attrs": {
    "accessories": [],
@@ -244731,7 +244731,7 @@
   "id": "marktplaats:m2474703646",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/21f75af6-33b6-4e52-bc52-bdcc2dd19481?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.9148904291014,
   "lon": 4.46740513139151,
   "new_ad_at": "2026-12-08T06:46:59+00:00",
@@ -251956,7 +251956,7 @@
   "id": "marktplaats:m2475778584",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bcaaefcc-0555-4586-9d78-ed3d97667821?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3808496227215,
   "lon": 4.79171899245663,
   "new_ad_at": "2026-12-10T22:47:27+00:00",
@@ -252034,7 +252034,7 @@
   "id": "marktplaats:m2475779341",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4d50c60c-0f36-4501-a606-0fe899e6b9d6?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.9428412345801,
   "lon": 4.48164386076565,
   "new_ad_at": "2026-12-14T01:58:05+00:00",
@@ -252256,7 +252256,7 @@
   "id": "marktplaats:m2475815236",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ac6b4333-f864-42ff-bc7f-bd988e224c61?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.4266967251562,
   "llm_attrs": {
    "accessories": [],
@@ -252397,7 +252397,7 @@
   "id": "marktplaats:m2475859862",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/afaa9c5c-12c6-4ca9-9136-3a2369e47c4f?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3592594284717,
   "llm_attrs": {
    "accessories": [],
@@ -252489,7 +252489,7 @@
   "id": "marktplaats:m2475860306",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ec6431d3-e6c8-4882-84e1-f9c6123b6169?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.1157599006368,
   "lon": 5.28131807338883,
   "new_ad_at": "2026-12-14T01:58:05+00:00",
@@ -252639,7 +252639,7 @@
   "id": "marktplaats:m2475882762",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fd654a2f-7f7b-4d51-a631-3b43b4455a3a?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.2500124288738,
   "llm_attrs": {
    "accessories": [
@@ -252865,7 +252865,7 @@
   "id": "marktplaats:m2475903881",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3bc92f22-cddd-415e-9e09-eed882c84354?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.8423564712693,
   "llm_attrs": {
    "accessories": [
@@ -253108,7 +253108,7 @@
   "id": "marktplaats:m2475935985",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/42dfe691-65ca-41cf-baf7-f7bdf59e8d3e?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3729728873572,
   "llm_attrs": {
    "accessories": [
@@ -253203,7 +253203,7 @@
   "id": "marktplaats:m2475946303",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7b0fdecc-089c-42b4-83d6-8f3f36e96d83?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3808496227215,
   "lon": 4.79171899245663,
   "new_ad_at": "2026-12-14T01:58:05+00:00",
@@ -253473,7 +253473,7 @@
   "id": "marktplaats:m2475961882",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/93c54fd0-10a8-460a-abbc-71b7f91f7e36?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.1557574621831,
   "llm_attrs": {
    "accessories": [
@@ -253500,7 +253500,7 @@
   "lon": 5.372849602862,
   "new_ad_at": "2026-12-11T23:33:26+00:00",
   "new_ad_on": "2026-12-12",
-  "posted_at": "Gisteren",
+  "posted_at": "Eergisteren",
   "price_eur": 2500,
   "price_history": [
    [
@@ -253621,7 +253621,7 @@
   "id": "marktplaats:m2475977576",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6f945114-62a8-4ea0-89c1-0cd267446841?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.2372833402097,
   "llm_attrs": {
    "accessories": [
@@ -253779,7 +253779,7 @@
   "id": "marktplaats:m2475989786",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/96137a6d-7186-4710-8bf0-9e094187b511?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.2372833402097,
   "llm_attrs": {
    "accessories": [
@@ -254104,7 +254104,7 @@
   "id": "marktplaats:m2476023011",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/38c3d5fa-8523-4aa2-867f-45dc7c98cd4c?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.4455836446646,
   "lon": 5.857762536704,
   "new_ad_at": "2026-12-11T23:33:26+00:00",
@@ -254177,7 +254177,7 @@
   "id": "marktplaats:m2476047432",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0b781438-943f-4431-8422-7ad46a7114c5?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.366982341158,
   "lon": 4.86825067624452,
   "new_ad_at": "2026-12-11T23:33:26+00:00",
@@ -254301,7 +254301,7 @@
   "id": "marktplaats:m2476076353",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f18e7c15-e6af-4291-884d-ab82929bb450?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.4031903868279,
   "llm_attrs": {
    "accessories": [],
@@ -254651,7 +254651,7 @@
   "id": "marktplaats:m2476150727",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/66a43faa-b609-464a-884f-569e5d60d351?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3571221130456,
   "lon": 4.8784841361117,
   "new_ad_at": "2026-12-15T01:48:07+00:00",
@@ -254724,7 +254724,7 @@
   "id": "marktplaats:m2476155027",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/98bceef1-9ff9-4aaa-9e5a-3f8186bf0e9e?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.344393728223,
   "lon": 4.89942459879781,
   "new_ad_at": "2026-12-15T01:48:07+00:00",
@@ -254854,7 +254854,7 @@
   "id": "marktplaats:m2476191656",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/64d39940-5bf3-48de-8c7b-21d72558dd58?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.2426875546477,
   "llm_attrs": {
    "accessories": [
@@ -255320,7 +255320,7 @@
   "id": "marktplaats:m2476209781",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e97a98be-a6ae-4621-9e56-0b6862daaa4a?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3365068228798,
   "lon": 4.87170902895118,
   "new_ad_at": "2026-12-15T01:48:07+00:00",
@@ -255839,7 +255839,7 @@
   "id": "marktplaats:m2476249388",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/244d796c-2684-4c84-a02c-c777cec1cec0?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.1880202856406,
   "llm_attrs": {
    "accessories": [
@@ -255868,7 +255868,7 @@
   "lon": 4.42935518955861,
   "new_ad_at": "2026-12-12T22:14:21+00:00",
   "new_ad_on": "2026-12-12",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 2300,
   "price_history": [
    [
@@ -256087,7 +256087,7 @@
   "id": "marktplaats:m2476254207",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3cf06578-a657-46f2-9fb3-8cda86d75076?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.0937486779104,
   "lon": 5.2416430988127,
   "new_ad_at": "2026-12-15T01:48:07+00:00",
@@ -256305,7 +256305,7 @@
   "id": "marktplaats:m2476261331",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/524d72e4-ec4d-4060-83c6-3fb28f611480?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.0342587502429,
   "llm_attrs": {
    "accessories": [],
@@ -256570,7 +256570,7 @@
   "id": "marktplaats:m2476281205",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ad915f7a-f750-4b0e-b03c-38fbb9779775?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.0933482638858,
   "lon": 4.30390411581383,
   "new_ad_at": "2026-12-16T02:22:09+00:00",
@@ -256716,7 +256716,7 @@
   "id": "marktplaats:m2476284004",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/15966870-9ab2-4061-9c58-f654172ed1c8?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.1048561749722,
   "lon": 5.02164380567014,
   "new_ad_at": "2026-12-16T02:22:09+00:00",
@@ -259142,7 +259142,7 @@
   "id": "marktplaats:m2476616188",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c4420d1d-62b7-4228-9a63-ac91a43b14c2?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.6657693631598,
   "lon": 5.20067751228009,
   "new_ad_at": "2026-12-14T01:58:05+00:00",
@@ -259386,7 +259386,7 @@
   "id": "marktplaats:m2476636674",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/24dd4146-b755-4d58-aaf2-251cfeb80982?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.4400502629274,
   "lon": 5.46296903966971,
   "new_ad_at": "2026-12-14T01:58:05+00:00",
@@ -262238,7 +262238,7 @@
   "id": "marktplaats:m2476993473",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/19faab78-e611-4318-8e54-1120b448557b?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3899400708443,
   "llm_attrs": {
    "accessories": [],
@@ -262262,7 +262262,7 @@
   "lon": 4.88147164761754,
   "new_ad_at": "2026-12-15T01:48:07+00:00",
   "new_ad_on": "2026-12-15",
-  "posted_at": "Eergisteren",
+  "posted_at": "17 dec 26",
   "price_eur": null,
   "price_history": [
    [
@@ -264349,7 +264349,7 @@
   "id": "marktplaats:m2477308596",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ca8a32c3-1242-4189-bb57-8b8061e64e8e?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.690018148125,
   "llm_attrs": {
    "accessories": [
@@ -264856,7 +264856,7 @@
   "id": "marktplaats:m2477362668",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/56a8eda8-6cac-4c6c-9b35-8e2edc75c83b?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.4388662831867,
   "llm_attrs": {
    "accessories": [
@@ -265686,7 +265686,7 @@
   "id": "marktplaats:m2477440794",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/600ef473-a35f-4cc5-95b3-148128805e2f?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3691625140805,
   "llm_attrs": {
    "accessories": [
@@ -265835,7 +265835,7 @@
   "id": "marktplaats:m2477451047",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5424634a-b401-4552-9908-9bf6b2d55ab8?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3409513738897,
   "llm_attrs": {
    "accessories": [
@@ -265932,7 +265932,7 @@
   "id": "marktplaats:m2477502630",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5b447b20-48ca-42f7-ac57-4b2c65720bfe?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.7324057759327,
   "lon": 5.54376741766251,
   "new_ad_at": "2026-12-16T02:22:09+00:00",
@@ -266007,9 +266007,9 @@
   "first_seen": "2026-12-16",
   "full_description": true,
   "id": "marktplaats:m2477562931",
-  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2f7a056d-fda2-4d65-81c3-5dd04b549846?rule=ecg_mp_eps$_82.jpg",
+  "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/16ed864d-8f16-40a5-8417-6a5df535f721?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.5377031287093,
   "llm_attrs": {
    "accessories": [
@@ -266103,7 +266103,7 @@
   "id": "marktplaats:m2477575425",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/dcdc335f-edca-4939-abff-86eb5466d95b?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3853687858595,
   "lon": 4.92406207906688,
   "new_ad_at": "2026-12-18T23:44:25+00:00",
@@ -266176,7 +266176,7 @@
   "id": "marktplaats:m2477577216",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9d007fdd-1cad-4da5-8a48-3a431500c7b5?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.0707387070979,
   "lon": 4.2781365459874,
   "new_ad_at": "2026-12-18T23:44:25+00:00",
@@ -266249,7 +266249,7 @@
   "id": "marktplaats:m2477584129",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/45d1f59d-2925-4260-89a5-5f52ab0e23f9?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.8728060570618,
   "lon": 5.86526899215517,
   "new_ad_at": "2026-12-16T17:17:21+00:00",
@@ -266326,7 +266326,7 @@
   "id": "marktplaats:m2477591530",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0c93ec71-4114-4897-ab08-2cb6fca5c8cf?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.2054845255107,
   "lon": 5.29240733605252,
   "new_ad_at": "2026-12-19T12:11:16+00:00",
@@ -266451,7 +266451,7 @@
   "id": "marktplaats:m2477606659",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/84f72826-2e9b-4f09-bd8b-d99b9c303807?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.294048671665,
   "llm_attrs": {
    "accessories": [
@@ -266707,7 +266707,7 @@
   "id": "marktplaats:m2477608230",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a126ec83-09f3-4cbf-a3f4-39f17082b8b3?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.8728060570618,
   "lon": 5.86526899215517,
   "new_ad_at": "2026-12-19T12:11:16+00:00",
@@ -266831,7 +266831,7 @@
   "id": "marktplaats:m2477608704",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2d1730ab-6aca-4012-9af0-9ac2914902a8?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.294048671665,
   "llm_attrs": {
    "accessories": [
@@ -267051,7 +267051,7 @@
   "id": "marktplaats:m2477633141",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8fbd4267-5de6-4144-9edf-2a76307e9d18?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.6291037386022,
   "llm_attrs": {
    "accessories": [
@@ -267147,7 +267147,7 @@
   "id": "marktplaats:m2477638459",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a2f7a745-2563-4ed1-8348-3194f9cebf78?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.5377031287093,
   "lon": 6.05478747990138,
   "new_ad_at": "2026-12-19T12:11:16+00:00",
@@ -267220,7 +267220,7 @@
   "id": "marktplaats:m2477647392",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e5ee623b-150c-4156-9e74-2d6fc3b68737?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.2659181523647,
   "lon": 6.18829802214941,
   "new_ad_at": "2026-12-19T12:11:16+00:00",
@@ -267293,7 +267293,7 @@
   "id": "marktplaats:m2477653470",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/81980b8e-d12b-42dc-b25a-83f74537e852?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.9344975098573,
   "lon": 4.46981239269625,
   "new_ad_at": "2026-12-16T17:17:21+00:00",
@@ -267422,7 +267422,7 @@
   "id": "marktplaats:m2477660234",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/51d085a8-b957-48aa-9891-a3f1980046e9?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3409513738897,
   "llm_attrs": {
    "accessories": [
@@ -267577,7 +267577,7 @@
   "id": "marktplaats:m2477665859",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b76a4ea4-0631-4d08-9aae-027d2bc3c4c0?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.4500930878705,
   "llm_attrs": {
    "accessories": [
@@ -267681,12 +267681,12 @@
   "id": "marktplaats:m2477672194",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fe701c4b-bebd-4755-86f2-824ba63b623a?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.4884025700474,
   "lon": 5.65038121217669,
   "new_ad_at": "2026-12-16T17:17:21+00:00",
   "new_ad_on": "2026-12-16",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 75,
   "price_history": [
    [
@@ -267807,7 +267807,7 @@
   "id": "marktplaats:m2477677746",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/502515a4-ae0d-4763-b7c3-a4988ea69924?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.514613741385,
   "llm_attrs": {
    "accessories": [
@@ -267962,7 +267962,7 @@
   "id": "marktplaats:m2477681991",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4b864ad0-3881-4cc7-8434-b4304ba02605?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.4472020201704,
   "llm_attrs": {
    "accessories": [
@@ -268115,7 +268115,7 @@
   "id": "marktplaats:m2477699805",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/80a9d9f6-54d9-4578-a970-8bcba25dfae6?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.1632943534153,
   "llm_attrs": {
    "accessories": [],
@@ -268259,7 +268259,7 @@
   "id": "marktplaats:m2477699812",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f9d3f12d-0658-421f-a49d-1063a8b91590?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.1632943534153,
   "llm_attrs": {
    "accessories": [],
@@ -268356,7 +268356,7 @@
   "id": "marktplaats:m2477708300",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0d83b4ba-535d-4ee7-8f82-ea9608511a67?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.1027331664166,
   "lon": 5.09468447742529,
   "new_ad_at": "2026-12-16T17:17:21+00:00",
@@ -268429,7 +268429,7 @@
   "id": "marktplaats:m2477710690",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b41e5b4f-0c67-4354-a758-36da82b9d2e7?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.4469937227979,
   "lon": 6.32597478067944,
   "new_ad_at": "2026-12-16T17:17:21+00:00",
@@ -268502,7 +268502,7 @@
   "id": "marktplaats:m2477718786",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c8d14411-4503-4962-ba9c-6790746bc717?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.6618266784494,
   "lon": 4.84157216524476,
   "new_ad_at": "2026-12-16T17:17:21+00:00",
@@ -268631,7 +268631,7 @@
   "id": "marktplaats:m2477743271",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e3ce3ebd-5b90-40a0-abdb-eb9da6350c15?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.4030694789333,
   "llm_attrs": {
    "accessories": [
@@ -268791,7 +268791,7 @@
   "id": "marktplaats:m2477766064",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/395b4122-d98f-4387-93ee-17d26879566c?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3524687948735,
   "llm_attrs": {
    "accessories": [
@@ -268894,7 +268894,7 @@
   "id": "marktplaats:m2477774709",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/12646f95-5b9a-4a45-a6d0-20094fa8777d?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3286772141443,
   "lon": 5.54328936525363,
   "new_ad_at": "2026-12-17T00:07:10+00:00",
@@ -269680,7 +269680,7 @@
   "id": "marktplaats:m2477922022",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b9826d2d-b141-4bb0-afe2-fd125e8ff7b9?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.0796503272398,
   "llm_attrs": {
    "accessories": [
@@ -269707,7 +269707,7 @@
   "lon": 5.12687543424733,
   "new_ad_at": "2026-12-17T13:09:11+00:00",
   "new_ad_on": "2026-12-17",
-  "posted_at": "Eergisteren",
+  "posted_at": "17 dec 26",
   "price_eur": 4750,
   "price_history": [
    [
@@ -269987,12 +269987,12 @@
   "id": "marktplaats:m2477940931",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8605ff8a-cf1f-4389-904d-b5050eed47b4?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3642554059453,
   "lon": 4.86950525372008,
   "new_ad_at": "2026-12-17T13:09:11+00:00",
   "new_ad_on": "2026-12-17",
-  "posted_at": "Eergisteren",
+  "posted_at": "17 dec 26",
   "price_eur": 150,
   "price_history": [
    [
@@ -270116,7 +270116,7 @@
   "id": "marktplaats:m2477942716",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d16f8582-305f-4034-9eb2-87630741b0b6?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.220002425967,
   "llm_attrs": {
    "accessories": [
@@ -270149,7 +270149,7 @@
   "lon": 4.48153959719086,
   "new_ad_at": "2026-12-17T13:09:11+00:00",
   "new_ad_on": "2026-12-17",
-  "posted_at": "Eergisteren",
+  "posted_at": "17 dec 26",
   "price_eur": 3500,
   "price_history": [
    [
@@ -270486,7 +270486,7 @@
   "id": "marktplaats:m2477990846",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bed41819-7502-45a1-835a-c931592e6b36?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.0545010500489,
   "llm_attrs": {
    "accessories": [
@@ -270514,7 +270514,7 @@
   "lon": 4.47099821034011,
   "new_ad_at": "2026-12-17T13:09:11+00:00",
   "new_ad_on": "2026-12-17",
-  "posted_at": "Eergisteren",
+  "posted_at": "17 dec 26",
   "price_eur": null,
   "price_history": [
    [
@@ -271225,7 +271225,7 @@
   "id": "marktplaats:m2478028785",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/41e3268c-744a-4ddc-a14e-c4b4ee701531?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.9322159739373,
   "llm_attrs": {
    "accessories": [],
@@ -271465,12 +271465,12 @@
   "id": "marktplaats:m2478051710",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/45d481b2-d9c0-4259-8042-b0ef1c7c9a66?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.2869174808641,
   "lon": 4.59532810278397,
   "new_ad_at": "2026-12-17T19:03:00+00:00",
   "new_ad_on": "2026-12-17",
-  "posted_at": "Eergisteren",
+  "posted_at": "17 dec 26",
   "price_eur": 125,
   "price_history": [
    [
@@ -271696,12 +271696,12 @@
   "id": "marktplaats:m2478062044",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8b353949-5398-428d-b942-fecc24218b17?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.4174818837055,
   "lon": 5.55819573218346,
   "new_ad_at": "2026-12-17T19:03:00+00:00",
   "new_ad_on": "2026-12-17",
-  "posted_at": "Eergisteren",
+  "posted_at": "17 dec 26",
   "price_eur": 249,
   "price_history": [
    [
@@ -271823,7 +271823,7 @@
   "id": "marktplaats:m2478066561",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/810af0d1-1dea-4ae0-918a-53e5cdbe5620?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.0537880570421,
   "llm_attrs": {
    "accessories": [
@@ -271854,7 +271854,7 @@
   "lon": 4.49453761156245,
   "new_ad_at": "2026-12-17T19:03:00+00:00",
   "new_ad_on": "2026-12-17",
-  "posted_at": "Eergisteren",
+  "posted_at": "17 dec 26",
   "price_eur": null,
   "price_history": [
    [
@@ -273300,12 +273300,12 @@
   "id": "marktplaats:m2478173461",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/08bf841d-997a-46a2-8248-3059fee6b1a9?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.1600260094669,
   "lon": 5.35213061286828,
   "new_ad_at": "2026-12-18T12:48:46+00:00",
   "new_ad_on": "2026-12-18",
-  "posted_at": "Gisteren",
+  "posted_at": "Eergisteren",
   "price_eur": 200,
   "price_history": [
    [
@@ -275385,12 +275385,12 @@
   "id": "marktplaats:m2478493106",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6e8e1b3d-ec7b-4fe3-ab63-10b235bab6a0?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.2979168779175,
   "lon": 4.70512926496524,
   "new_ad_at": "2026-12-19T12:11:16+00:00",
   "new_ad_on": "2026-12-19",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 100,
   "price_history": [
    [
@@ -275458,12 +275458,12 @@
   "id": "marktplaats:m2478506185",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/90ddba23-9478-468e-88fe-04c6c72e520d?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.045790780978,
   "lon": 5.55771410941704,
   "new_ad_at": "2026-12-19T12:11:16+00:00",
   "new_ad_on": "2026-12-19",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 245,
   "price_history": [
    [
@@ -275535,7 +275535,7 @@
   "id": "marktplaats:m2478543666",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/371c17bc-5292-4218-9913-7d926f8fa8ef?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3365617547039,
   "llm_attrs": {
    "accessories": [
@@ -275561,7 +275561,7 @@
   "lon": 4.97016954973962,
   "new_ad_at": "2026-12-19T12:11:16+00:00",
   "new_ad_on": "2026-12-19",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": null,
   "price_history": [
    [
@@ -275629,12 +275629,12 @@
   "id": "marktplaats:m2478556256",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7168ea77-0a2e-497f-9d88-7fe8f6e2f593?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3518699902286,
   "lon": 4.62787834454257,
   "new_ad_at": "2026-12-19T12:11:16+00:00",
   "new_ad_on": "2026-12-19",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 35,
   "price_history": [
    [
@@ -275702,12 +275702,12 @@
   "id": "marktplaats:m2478579811",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2fe50387-491a-43d5-b3d1-460a6a402749?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.9579027351025,
   "lon": 4.46885109483123,
   "new_ad_at": "2026-12-19T12:11:16+00:00",
   "new_ad_on": "2026-12-19",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 150,
   "price_history": [
    [
@@ -275827,7 +275827,7 @@
   "id": "marktplaats:m2478585190",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/541f6622-f4de-4ce9-8de6-6a546aa89bb4?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3144114323321,
   "llm_attrs": {
    "accessories": [
@@ -275856,7 +275856,7 @@
   "lon": 4.67332384068737,
   "new_ad_at": "2026-12-19T12:11:16+00:00",
   "new_ad_on": "2026-12-19",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 4775,
   "price_history": [
    [
@@ -275924,12 +275924,12 @@
   "id": "marktplaats:m2478597313",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d06586d7-3b67-427c-9765-b5e83a4f8b20?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.084666679485,
   "lon": 4.39472919517111,
   "new_ad_at": "2026-12-19T12:11:16+00:00",
   "new_ad_on": "2026-12-19",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 20,
   "price_history": [
    [
@@ -275997,12 +275997,12 @@
   "id": "marktplaats:m2478606961",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1c9bb93e-9c64-4ea1-adfa-7d57426d067a?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.6339833494795,
   "lon": 4.77324749709431,
   "new_ad_at": "2026-12-19T17:07:46+00:00",
   "new_ad_on": "2026-12-19",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 100,
   "price_history": [
    [
@@ -276123,7 +276123,7 @@
   "id": "marktplaats:m2478625677",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/558c536c-75c4-4f11-a6d2-c67ea7e72ea0?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.4393854099332,
   "llm_attrs": {
    "accessories": [
@@ -276153,7 +276153,7 @@
   "lon": 4.87565777111702,
   "new_ad_at": "2026-12-19T17:07:46+00:00",
   "new_ad_on": "2026-12-19",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 4000,
   "price_history": [
    [
@@ -276225,12 +276225,12 @@
   "id": "marktplaats:m2478686830",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0d42658e-8638-4168-a5b8-3cfaa93c518b?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.3666216872113,
   "lon": 4.53953586335145,
   "new_ad_at": "2026-12-19T17:07:46+00:00",
   "new_ad_on": "2026-12-19",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 110,
   "price_history": [
    [
@@ -276298,12 +276298,12 @@
   "id": "marktplaats:m2478693572",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b4d504c8-6d6c-461c-a535-bfe8993975d3?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.1617268082098,
   "lon": 5.36433871806088,
   "new_ad_at": "2026-12-19T17:07:46+00:00",
   "new_ad_on": "2026-12-19",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 90,
   "price_history": [
    [
@@ -276422,7 +276422,7 @@
   "id": "marktplaats:m2478706083",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bf5d8b8a-b90a-4559-a6ae-fa12d37f21a0?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.9227012472308,
   "llm_attrs": {
    "accessories": [
@@ -276450,7 +276450,7 @@
   "lon": 4.46213016012001,
   "new_ad_at": "2026-12-19T17:07:46+00:00",
   "new_ad_on": "2026-12-19",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 3350,
   "price_history": [
    [
@@ -276520,7 +276520,7 @@
   "id": "marktplaats:m2478712570",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d52d9a92-04f9-4616-b481-f20de356fba8?rule=ecg_mp_eps$_82.jpg",
   "kind": "new",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.211690009341,
   "llm_attrs": {
    "accessories": [],
@@ -276544,7 +276544,7 @@
   "lon": 5.96617837729299,
   "new_ad_at": "2026-12-19T17:07:46+00:00",
   "new_ad_on": "2026-12-19",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": null,
   "price_history": [
    [
@@ -276666,7 +276666,7 @@
   "id": "marktplaats:m2478776411",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2a7d6812-bd3c-41cb-8446-f73e9c8f3f27?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 52.2570965699368,
   "llm_attrs": {
    "accessories": [
@@ -276692,7 +276692,7 @@
   "lon": 6.99964172913572,
   "new_ad_at": "2026-12-19T21:21:04+00:00",
   "new_ad_on": "2026-12-19",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 3270,
   "price_history": [
    [
@@ -276760,12 +276760,12 @@
   "id": "marktplaats:m2478779701",
   "image": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ac14cc35-0d38-4c21-9657-7063aa9db9fa?rule=ecg_mp_eps$_82.jpg",
   "kind": "used",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "lat": 51.9714402052261,
   "lon": 4.5779109998672,
   "new_ad_at": "2026-12-19T21:21:04+00:00",
   "new_ad_on": "2026-12-19",
-  "posted_at": "Vandaag",
+  "posted_at": "Gisteren",
   "price_eur": 200,
   "price_history": [
    [
